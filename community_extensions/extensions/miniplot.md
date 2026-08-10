@@ -74,8 +74,8 @@ docs:
 
 extension_star_count: 23
 extension_star_count_pretty: 23
-extension_download_count: 1113
-extension_download_count_pretty: 1.1k
+extension_download_count: 995
+extension_download_count_pretty: 995
 image: '/images/community_extensions/social_preview/preview_community_extension_miniplot.png'
 layout: community_extension_doc
 ---
